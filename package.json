@@ -1,0 +1,31 @@
+{
+  "name": "wa-blog",
+  "version": "1.0.0",
+  "description": "A simple blog website built with wnode framework using markdown files for content",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benlue/wa-blog.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benlue/wa-blog/issues"
+  },
+  "homepage": "https://github.com/benlue/wa-blog#readme",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "keywords": [
+    "wnode",
+    "blog",
+    "markdown",
+    "webapp",
+    "bootstrap5",
+    "cms"
+  ],
+  "author": "Ben Lue",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
