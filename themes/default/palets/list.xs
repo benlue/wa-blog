@@ -9,7 +9,7 @@ exports.checkIn = {
 }
 
 // Model - hardcoded article data
-exports.model = function(inData, ctx, cb) {
+exports.model = function(inData) {
     const articles = [
         {
             id: 'article1',
@@ -31,14 +31,15 @@ exports.model = function(inData, ctx, cb) {
         }
     ]
 
-    cb({
+    return  {
         code: 0,
         value: {
             articles: articles,
             activeArticle: inData.activeArticle
         }
-    })
+    }
 }
+
 
 // View - generate HTML
 exports.view = function(model) {

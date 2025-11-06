@@ -1,10 +1,6 @@
 const  listXS = require('../palets/list.xs')
 
 
-// Parameter validation
-exports.checkIn = {
-}
-
 // View - generate HTML
 exports.view = function(model, ctx) {
     const root = xs.root(css())

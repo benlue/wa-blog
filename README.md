@@ -84,18 +84,6 @@ No database required - just markdown files and a simple configuration array!
 - **License**: MIT
 - **Framework**: wnode with Bootstrap 5 integration
 
-## Vibe Coding (AI-Assisted Development)
-
-This project is optimized for AI-assisted development (sometimes called "Vibe Coding"). It includes comprehensive documentation to help AI coding tools understand wnode's patterns:
-
-- **[CLAUDE.md](CLAUDE.md)** - AI coding assistant configuration
-- **[doc/references/](doc/references/)** - Complete wnode coding patterns and WBS5 (Bootstrap 5) integration guides
-
-If you use AI coding tools other than Claude Code, you can adapt the configuration:
-- **Cursor**: Rename to `.cursorrules`
-- **GitHub Copilot**: Move to `.github/copilot-instructions.md`
-- **Other tools**: Check your tool's documentation for the appropriate filename
-
 ## Key Features
 
 - **Markdown-based content**: No database required, just edit `.md` files
