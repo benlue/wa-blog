@@ -16,7 +16,7 @@ exports.view = function(model, ctx) {
             .add(
                 xs.div({class: 'container-fluid'})
                     .add(xs.e('h1', {class: 'display-4 fw-bold text-primary mb-4'}, 'Welcome To My Blog'))
-                    .add(xs.e('p', {class: 'lead text-muted'}, 'Select an article from the left panel to read.'))
+                    .add(xs.e('p', {class: 'lead text-muted'}, 'Select an article from the left panel to read...'))
             )
     )
 
